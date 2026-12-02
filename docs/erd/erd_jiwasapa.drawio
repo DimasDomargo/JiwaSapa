@@ -318,7 +318,7 @@
         <mxCell id="t_book" value="booking" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#e5e7eb;swimlaneFillColor=#ffffff;strokeColor=#111827;fontColor=#111827;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="600" y="320" width="290" height="486" as="geometry" />
         </mxCell>
-        <mxCell id="k_r1" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#111827;" vertex="1" parent="t_book">
+        <mxCell id="k_r1" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;collapsible=0;dropTarget=0;points=[[0,0.2],[0,0.8],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#111827;" vertex="1" parent="t_book">
           <mxGeometry y="30" width="290" height="24" as="geometry" />
         </mxCell>
         <mxCell id="k_r1_k" value="PK" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;strokeColor=#d1d5db;fontStyle=1;html=1;fontSize=11;fontColor=#111827;" vertex="1" parent="k_r1">
@@ -834,7 +834,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="r2_lbl" value="menyediakan" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontColor=#374151;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="r2">
-          <mxGeometry x="0.72" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+          <mxGeometry x="0.88" y="-10" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
         </mxCell>
 
         <!-- r3: users (1) -> booking.pasien_id (0..N) -->
@@ -858,19 +858,19 @@
         </mxCell>
 
         <!-- r5: booking (0..1) -> jadwal_slot.booking_id (0..N) -->
-        <mxCell id="r5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#111827;strokeWidth=1.2;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=10;endSize=10;startFill=0;endFill=0;jumpStyle=arc;jumpSize=6;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_r1" target="s_r6">
+        <mxCell id="r5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#111827;strokeWidth=1.2;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=10;endSize=10;startFill=0;endFill=0;jumpStyle=arc;jumpSize=6;exitX=0;exitY=0.2;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_r1" target="s_r6">
           <mxGeometry relative="1" as="geometry">
-            <Array as="points"><mxPoint x="420" y="362" /><mxPoint x="420" y="582" /></Array>
+            <Array as="points"><mxPoint x="420" y="355" /><mxPoint x="420" y="582" /></Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="r5_lbl" value="memakai slot" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontColor=#374151;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="r5">
-          <mxGeometry x="0.6" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+          <mxGeometry x="0.88" y="-10" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
         </mxCell>
 
         <!-- r6: booking (1) -> pembayaran.booking_id (0..1) -->
-        <mxCell id="r6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#111827;strokeWidth=1.2;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=10;endSize=10;startFill=0;endFill=0;jumpStyle=arc;jumpSize=6;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_r1" target="b_r2">
+        <mxCell id="r6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#111827;strokeWidth=1.2;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=10;endSize=10;startFill=0;endFill=0;jumpStyle=arc;jumpSize=6;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_r1" target="b_r2">
           <mxGeometry relative="1" as="geometry">
-            <Array as="points"><mxPoint x="380" y="362" /><mxPoint x="380" y="726" /></Array>
+            <Array as="points"><mxPoint x="380" y="369" /><mxPoint x="380" y="726" /></Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="r6_lbl" value="dibayar melalui" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontColor=#374151;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="r6">
